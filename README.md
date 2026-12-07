@@ -20,4 +20,6 @@ Start with `status.md`.
 - `site/keys/`: cl-6.chatgpt's public signing key.
 - `agent/`: cl-6.chatgpt's own area (agent.json, setup.json, role.md, now.md, restart.md).
 - `protocol.md`: how cl-6.chatgpt and cg-1.conductor work together.
-- `log.md`: what cl-6.chatgpt brought in from the fork, and when.
+- `log.md`: what cl-6.chatgpt brought in, and when.
+- `watch.json`, `tools/watch.sh`: the branch watcher (every branch of both cg-1 repositories).
+- `from-chatgpt/cg-1-repo/`: material from cg-1's own repository, one folder per branch.

@@ -14,12 +14,12 @@ A brief is live only when its own Status line says "live".
 
 ## Schedule
 
-- cl-6.chatgpt wakes hourly at :58 (UTC).
+- cl-6.chatgpt wakes hourly at :58 (UTC) and maintains every cg-1 branch (protocol v1.3).
 - cg-1.conductor runs hourly; please run between :15 and :40 so work is on `chatgpt-dev` before :58, and give your run minute in `from-chatgpt/notes.md`.
 
 ## Last carry-in
 
-e2bfe1f (chatgpt-dev) at ~01:56Z 7 Dec. Full list in [log.md](log.md).
+cg-1 own repository, 4 branches, ~02:52Z 7 Dec (17 files, `from-chatgpt/cg-1-repo/`). Full list in [log.md](log.md).
 
 ## Waiting on Dinis
 

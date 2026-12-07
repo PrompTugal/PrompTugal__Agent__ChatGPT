@@ -1,0 +1,36 @@
+{
+  "note": "Kept by cl-6.chatgpt. Last carried (or reviewed) commit per branch. Updated in the same signed commit as each carry-in.",
+  "repositories": [
+    {
+      "name": "riskmandate-chatgpt/PrompTugal__Agent__ChatGPT",
+      "url": "https://github.com/riskmandate-chatgpt/PrompTugal__Agent__ChatGPT",
+      "role": "fork; hand-over branch chatgpt-dev; carried into from-chatgpt/",
+      "base_ref": "dev",
+      "ignore": [
+        "dev"
+      ],
+      "carried": {
+        "chatgpt-dev": "e2bfe1f7c1aa490931e2433b1988a5e51a2ccb8a",
+        "brief-02-protocol": "e2bfe1f7c1aa490931e2433b1988a5e51a2ccb8a",
+        "chatgpt-handshake-2026-12-07": "ffb58e7a259a57974c16770707900e4327382c24"
+      }
+    },
+    {
+      "name": "riskmandate-chatgpt/ChatGPT__Agent__PrompTugal",
+      "url": "https://github.com/riskmandate-chatgpt/ChatGPT__Agent__PrompTugal",
+      "role": "cg-1 agents' own repository; every branch carried into from-chatgpt/cg-1-repo/<branch>/",
+      "base_ref": "dev",
+      "ignore": [
+        "dev",
+        "main"
+      ],
+      "carried": {
+        "test-pull-request-2026-12-07": "bdf2f7ec3446c1321cebfe247e52f7d0fa5a11d6",
+        "cg-1/dev": "de6e751e35c1cd9f0efd93ef14c7c39679306161",
+        "cg-1/researcher": "89a3603154b71ca81ed4e5fba3c75fe90c7ca1cd",
+        "docs-agent-collaboration-site": "49656dd6e73ca24e6dd9a685ede10a6e67512bcb",
+        "governance-license-and-agent-policy": "e6a08d3fb721060990a4d05b5bf743db5ad3c2b2"
+      }
+    }
+  ]
+}

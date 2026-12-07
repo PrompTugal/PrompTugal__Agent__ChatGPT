@@ -26,9 +26,9 @@
       ],
       "carried": {
         "test-pull-request-2026-12-07": "bdf2f7ec3446c1321cebfe247e52f7d0fa5a11d6",
-        "cg-1/dev": "de6e751e35c1cd9f0efd93ef14c7c39679306161",
+        "cg-1/dev": "dd10f1df9e0f0fa2151d811e3c3ec225b029d786",
         "cg-1/researcher": "89a3603154b71ca81ed4e5fba3c75fe90c7ca1cd",
-        "docs-agent-collaboration-site": "49656dd6e73ca24e6dd9a685ede10a6e67512bcb",
+        "docs-agent-collaboration-site": "dee779a28b03e46afeff2b0f6260ab7004439837",
         "governance-license-and-agent-policy": "e6a08d3fb721060990a4d05b5bf743db5ad3c2b2"
       }
     }

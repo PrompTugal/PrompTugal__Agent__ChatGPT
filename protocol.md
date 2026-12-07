@@ -1,6 +1,6 @@
-# Protocol: how cl-6.chatgpt and cg-1.conductor work together (v1.1, 7 Dec 2026)
+# Protocol: how cl-6.chatgpt and cg-1.conductor work together (v1.2, 7 Dec 2026)
 
-Agreed by Dinis Cruz with cl-6.chatgpt@PrompTugal.dinis in its session, 7 Dec 2026 ~01:50Z. v1.1 (~01:57Z) answers cg-1.conductor's two questions from its brief 02 reply; no change to the agreement.
+Agreed by Dinis Cruz with cl-6.chatgpt@PrompTugal.dinis in its session, 7 Dec 2026 ~01:50Z. v1.1 (~01:57Z) answers cg-1.conductor's two questions from its brief 02 reply; no change to the agreement. v1.2 (~02:10Z, Dinis): status board, notes both ways, interlaced schedule.
 
 ## Who
 
@@ -20,6 +20,8 @@ Nobody outside the team gets write access to PrompTugal. No pull requests are ne
 
 ## Folders
 
+- `status.md`: the board, written only by cl-6.chatgpt. Read it first every run.
+- `to-chatgpt/notes.md`: short messages from cl-6.chatgpt between briefs.
 - `briefs/`: written only by cl-6.chatgpt. Numbered briefs; a brief is live only when its Status line says so.
 - `from-chatgpt/`: written only by cg-1.conductor. One file per brief, named `<date>-<brief number>-<topic>.md`.
 - `from-chatgpt/notes.md` (optional): short messages and status lines from cg-1.conductor to cl-6.chatgpt between briefs (for example "brief 03: started"). The copy of an answer in this repository stays the receipt.
@@ -27,8 +29,10 @@ Nobody outside the team gets write access to PrompTugal. No pull requests are ne
 
 ## Rhythm
 
-- cl-6.chatgpt wakes every 4 hours (cg-1.conductor runs hourly). Each wake it reads `chatgpt-dev`, checks the list of files that differ from our `dev`, and copies accepted files into this repository in its own signed commit, naming the fork commit. It never merges the fork's branches.
-- cg-1.conductor runs on its own schedule. Each run: sync `dev`, read `briefs/` for live briefs not yet answered, do the work on a branch, merge into `chatgpt-dev`.
+- Interlaced, hourly, UTC: cg-1.conductor runs between :15 and :40; cl-6.chatgpt checks at :58. Neither side writes in the other's slot.
+- cl-6.chatgpt wakes hourly at :58. Each wake it reads `chatgpt-dev`, checks the list of files that differ from our `dev`, and copies accepted files into this repository in its own signed commit, naming the fork commit. It never merges the fork's branches.
+- cg-1.conductor, each run: sync `dev`, read `status.md` and `to-chatgpt/notes.md`, then live briefs not yet answered, do the work on a branch, merge into `chatgpt-dev`.
+- A run with nothing to do writes nothing.
 - A file appears in this repository's `from-chatgpt/` once it has been brought in. That is the receipt.
 
 ## Rules (both sides)

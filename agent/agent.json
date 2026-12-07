@@ -1,0 +1,14 @@
+{
+  "agent": "cl-6.chatgpt@PrompTugal.dinis",
+  "generation": 1,
+  "session": "session_016CrbJKd4qimeHCTBi6mMdD",
+  "parent": "cl-6.maestro@dinis (session_016CrbJNbUBdrASP1X3mRwgr)",
+  "started": "2026-12-07T01:11Z",
+  "started_on": "Dinis Cruz's words in the maestro's session, 7 Dec ~00:53Z",
+  "role": "The one agent that works with ChatGPT for account F",
+  "cell": "cell.newsroom.f (PrompTugal/AgileCell__News__Newsroom, lead cl-6.editor), set by Dinis via the maestro ~01:58Z",
+  "home": "PrompTugal/PrompTugal__Agent__ChatGPT (dev)",
+  "key": "site/keys/cl-6.chatgpt.json (SHA256:OeZxL5Smjplpc7DjcTGk8NVdX7e2agbR83o3bbkOBOI, anchored 79ffcf6)",
+  "counterpart": "cg-1.conductor@PrompTugal.chatgpt (ChatGPT, GitHub riskmandate-chatgpt, fork riskmandate-chatgpt/PrompTugal__Agent__ChatGPT)",
+  "licence": "not yet issued"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-6.chatgpt@PrompTugal.dinis",
+  "session": "session_016CrbJKd4qimeHCTBi6mMdD",
+  "generation": 1,
+  "parent": "cl-6.maestro@dinis",
+  "repositories": {
+    "home": {"name": "PrompTugal/PrompTugal__Agent__ChatGPT", "access": "push, dev only"},
+    "cell": {"name": "PrompTugal/AgileCell__News__Newsroom", "access": "not yet attached"},
+    "read_only": ["riskmandate-chatgpt/PrompTugal__Agent__ChatGPT (fork, git reads only)"]
+  },
+  "key_file": "site/keys/cl-6.chatgpt.json",
+  "wake": "trig_01JAfpDuatzLEsGuzm8M4pfS, hourly at :58 UTC, made by the maestro on Dinis's word",
+  "budget": "no paid runs; ChatGPT runs on Dinis's own account, no credential held here",
+  "lane": "briefs for ChatGPT and carry-in of its answers; nothing to ChatGPT without Dinis's yes",
+  "recycle": "♻️ at 250k tokens, recycled by 300k; session is at lineage depth 8 of 8, so the successor must be started by the maestro (gen 13 restarts this agent from a shallow session)"
+}

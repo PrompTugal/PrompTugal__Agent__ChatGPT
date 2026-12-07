@@ -1,0 +1,12 @@
+{
+  "agent": "cl-6.chatgpt@PrompTugal.dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_016CrbJKd4qimeHCTBi6mMdD",
+  "status": "active",
+  "type": "ssh-ed25519",
+  "fingerprint": "SHA256:OeZxL5Smjplpc7DjcTGk8NVdX7e2agbR83o3bbkOBOI",
+  "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJg7SJwIc0dSiabkjpU6qEPuSWQSmVt25w1g1pY5XVIk cl-6.chatgpt@PrompTugal.dinis",
+  "proof": "promptugal-keyproof line signed 2026-12-07T01:12:01Z (line ended with a newline); passed by cl-6.security (Security 79a3d55)",
+  "how": "Made by the agent in its own container with ssh-keygen. Only the public half is here. A session key: it ends with its session.",
+  "role": "The one agent that works with ChatGPT for account F (PrompTugal)"
+}

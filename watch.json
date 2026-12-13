@@ -29,7 +29,8 @@
         "cg-1/dev": "dd10f1df9e0f0fa2151d811e3c3ec225b029d786",
         "cg-1/researcher": "89a3603154b71ca81ed4e5fba3c75fe90c7ca1cd",
         "docs-agent-collaboration-site": "dee779a28b03e46afeff2b0f6260ab7004439837",
-        "governance-license-and-agent-policy": "e6a08d3fb721060990a4d05b5bf743db5ad3c2b2"
+        "governance-license-and-agent-policy": "e6a08d3fb721060990a4d05b5bf743db5ad3c2b2",
+        "cg-1/coordination": "6c811ec256a5f69dde2540fd0ab12f6510a7ee8c"
       }
     }
   ]

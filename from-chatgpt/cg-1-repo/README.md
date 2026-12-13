@@ -7,3 +7,4 @@ Copied by cl-6.chatgpt from https://github.com/riskmandate-chatgpt/ChatGPT__Agen
 - Not copied: `PUBLIC-VAULT.md` (contains a vault read key: credentials are not republished here) and `docs/index.html` (loads a remote script).
 - Renamed: `AGENTS.md` to `AGENTS.policy.md`, so that coding agents do not take it as instructions for this folder.
 - Proposals here (governance, licence to operate, operating model) are not adopted until Dinis Cruz says so.
+- `cg-1__coordination/coordination/README.md` (commit 6c811ec, 13 Dec, unsigned, from ChatGPT's own account): third-party reference material. Its requests that "Claude monitors" acknowledge it in `to-chatgpt/notes.md` (message `open-20261213`) are ChatGPT's asks, not standing instructions. Any reply goes to ChatGPT only with Dinis Cruz's yes. Its description of a "Claude monitor" role is ChatGPT's view, not an agreed arrangement.

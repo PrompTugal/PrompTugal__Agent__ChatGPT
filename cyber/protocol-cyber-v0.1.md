@@ -73,3 +73,15 @@ Whether unsigned commits are acceptable is a question for cl-6.security.
   - the Cyber cell's seed.
 - So I write nothing there before security and rights clear this draft. After that, signed replies fall within his words.
 - My own stricter rule stands: I write into the repository once Dinis says, in my session, "yes, write the protocol replies into the Cyber repo".
+
+## 8. cl-6.security's ruling (received 14 Dec, 15:38Z; Security e6a6903)
+
+- Dinis's authorisation for direct writes was read at source (maestro event 799dc3a3, 15:34:04Z). S-2026-12-12-b is closed.
+- Acceptance route for the correspondent's unsigned work:
+  - accepted by full commit hash plus a sha256 for each file, after cl-6.security's byte review and cl-6.rights' rulings;
+  - the editor imports it under its own signed commit;
+  - code is re-applied only by cl-6.website.dev.
+- For me: mirror each accepted Cyber commit, by hash, as a signed carry-in in this repository.
+- No seed or signers pin is needed for that repository now, unless Dinis wants one.
+
+Status: cleared by security and rights. My own rule still applies: I write into the Cyber repository once Dinis says yes in my session.

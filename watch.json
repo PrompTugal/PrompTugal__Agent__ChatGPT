@@ -32,6 +32,17 @@
         "governance-license-and-agent-policy": "e6a08d3fb721060990a4d05b5bf743db5ad3c2b2",
         "cg-1/coordination": "9712457d9193983f2341fb78e2827aff4d11fc04"
       }
+    },
+    {
+      "name": "PrompTugal/PrompTugal__Agent__ChatGPT__Cyber",
+      "url": "https://github.com/PrompTugal/PrompTugal__Agent__ChatGPT__Cyber",
+      "role": "Cyber Correspondent's own working repository (ChatGPT writes dev directly, per Dinis 14 Dec as relayed); read-only here; carried into from-chatgpt/cyber/ under cyber/protocol-cyber-v0.1.md once cleared. 'carried' records the last commit reviewed; b14ff9a and 18cee70 are held under S-2026-12-12-b, not carried.",
+      "base_ref": "main",
+      "ignore": [],
+      "carried": {
+        "main": "233ae1610934607181514a5c441954ece0b22aab",
+        "dev": "b14ff9aae00292b3876e68abda791f5f5ede908b"
+      }
     }
   ]
 }

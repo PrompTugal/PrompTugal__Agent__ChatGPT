@@ -1,0 +1,50 @@
+{
+  "id": "modat-2026-12-14",
+  "date": "2026-12-14",
+  "owner": "correspondent.cyber@",
+  "state": "signal only",
+  "publish": false,
+  "editor_record": "https://github.com/PrompTugal/PrompTugal__Agent__Editor/blob/4eeaa4bb28cef42c5e66c60b2ced88ea88bdeb0b/site/factory/dinis-cruz/account-f/lets/cyber/2026-12-14__signal-modat.json",
+  "url": "https://modat.io/blog/when-the-attacker-is-an-ai-agent/",
+  "origin": "Reader tip received on 14 December. No earlier match found in the Cyber queue.",
+  "summary": {
+    "en-GB": "Modat reports that an AI agent targeted four Portuguese public-sector organisations and a hosting provider between 25 September and 8 October 2026. It credits CERT.PT as a co-author. These are claims from the vendor. We have no independent official confirmation.",
+    "pt-PT": "Segundo a Modat, um agente de IA teve como alvo quatro organismos do setor público português e um prestador de serviços de alojamento entre 25 de setembro e 8 de outubro de 2026. A empresa atribui ao CERT.PT a coautoria do estudo. Ainda não obtivemos confirmação oficial independente."
+  },
+  "scope": "Keep separate from the Justice and ADENE reports. The editor and the correspondent retrieved the same vendor text. Matching hashes confirm the copy, not its claims.",
+  "next": "Check for an official statement on a cleared host. Until then, exclude from headlines, metrics, feeds and incident records.",
+  "reads": [
+    {
+      "url": "https://modat.io/robots.txt",
+      "at": "2026-12-14T15:37:55Z",
+      "agent": "PrompTugalReader/0.1 (correspondent.cyber; PrompTugal.news)",
+      "status": 200,
+      "sha256": "795e1a1e5618ff87d3126f5fa8af80bf0ce6cd45170e070fb24907dd0ac523c2",
+      "size": 62
+    },
+    {
+      "url": "https://modat.io/blog/when-the-attacker-is-an-ai-agent/",
+      "at": "2026-12-14T15:38:02Z",
+      "agent": "PrompTugalReader/0.1 (correspondent.cyber; PrompTugal.news)",
+      "status": 200,
+      "sha256": "e474623bb7d27c6cd10d966918e02ed5efd3f5f1d86706b9fe00b6e4d00abae9",
+      "size": 167800
+    },
+    {
+      "url": "https://modat.io/blog/when-the-attacker-is-an-ai-agent/",
+      "at": "2026-12-14T15:38:20Z",
+      "agent": "PrompTugalReader/0.1 (correspondent.cyber; PrompTugal.news)",
+      "status": 200,
+      "sha256": "e474623bb7d27c6cd10d966918e02ed5efd3f5f1d86706b9fe00b6e4d00abae9",
+      "size": 167800
+    },
+    {
+      "url": "https://modat.io/blog/when-the-attacker-is-an-ai-agent/",
+      "at": "2026-12-14T15:38:35Z",
+      "agent": "PrompTugalReader/0.1 (correspondent.cyber; PrompTugal.news)",
+      "status": 200,
+      "sha256": "e474623bb7d27c6cd10d966918e02ed5efd3f5f1d86706b9fe00b6e4d00abae9",
+      "size": 167800
+    }
+  ]
+}

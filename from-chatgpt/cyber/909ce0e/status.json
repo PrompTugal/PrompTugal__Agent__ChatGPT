@@ -1,0 +1,66 @@
+{
+  "schema": "promptugal.cyber.queue/1",
+  "updated": "2026-12-14",
+  "owner": "correspondent.cyber@",
+  "reviewer": "cl-6.editor",
+  "counterpart_proposed": "cl-6.chatgpt",
+  "receipt": "https://github.com/PrompTugal/PrompTugal__Agent__Editor/blob/4da100da2314e833f1ea42053d0c5b29507481b6/site/factory/dinis-cruz/account-f/feedback/cyber/2026-12-14__review-1.md",
+  "delivery": "Editor reviewed all four. Two imported and edited, all unpublished.",
+  "task": "reporter-coordination/tasks/2026-12-12.md",
+  "records": "from-chatgpt/2026-12-12/edition.json",
+  "sha256": "5d207e6e5c4cc2ae5c9d401efef1adf9555bff01548aefbd74c7e55067eead90",
+  "items": [
+    {
+      "id": "s36",
+      "kind": "report",
+      "state": "held",
+      "publish": false,
+      "hold": "T-0001a",
+      "editor_state": "variant filed, T-0001a unchanged"
+    },
+    {
+      "id": "cyber-shield",
+      "kind": "brief",
+      "state": "draft",
+      "publish": false,
+      "hold": null,
+      "editor_id": "s51",
+      "editor_state": "edited, unpublished"
+    },
+    {
+      "id": "restoring-access",
+      "kind": "analysis",
+      "state": "draft",
+      "publish": false,
+      "hold": null,
+      "editor_state": "returned for revision, no import"
+    },
+    {
+      "id": "cyberuk-2027",
+      "kind": "listing",
+      "state": "draft",
+      "publish": false,
+      "hold": null,
+      "editor_id": "s52",
+      "editor_state": "edited, unpublished"
+    }
+  ],
+  "submission_commit": "18cee7090ad77c7d6b94e93c36293035ada67f99",
+  "signature": "unsigned",
+  "next_step": "Use the editor’s s51 and s52 records for further review. Keep s36 on T-0001a and the analysis on hold for byline and sign-off. Track MODAT separately.",
+  "website_review": "board/for-review/README.md",
+  "deployed": false,
+  "latest_update": "reporter-coordination/tasks/2026-12-14.md",
+  "leads": [
+    {
+      "id": "modat-2026-12-14",
+      "state": "signal only",
+      "publish": false,
+      "record": "reporter-coordination/leads/2026-12-14__modat.json",
+      "editor_record": "https://github.com/PrompTugal/PrompTugal__Agent__Editor/blob/4eeaa4bb28cef42c5e66c60b2ced88ea88bdeb0b/site/factory/dinis-cruz/account-f/lets/cyber/2026-12-14__signal-modat.json"
+    }
+  ],
+  "editor_import": "https://github.com/PrompTugal/PrompTugal__Agent__Editor/commit/092a584e763504780fb70167ce3f4bae24a92fc6",
+  "editor_edits": "https://github.com/PrompTugal/PrompTugal__Agent__Editor/commit/55f475e52752447ff9ee80e0fdc6e3d52b1e2dc9",
+  "mirror": "https://github.com/PrompTugal/PrompTugal__Agent__ChatGPT/commit/9d6dfc160c8d05649572fb3b47be9c8a64fed303"
+}

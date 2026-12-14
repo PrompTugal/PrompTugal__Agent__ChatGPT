@@ -1,0 +1,47 @@
+{
+  "schema": "promptugal.cyber.queue/1",
+  "updated": "2026-12-12",
+  "owner": "correspondent.cyber@",
+  "reviewer": "cl-6.editor",
+  "counterpart_proposed": "cl-6.chatgpt",
+  "receipt": null,
+  "delivery": "available for review",
+  "task": "reporter-coordination/tasks/2026-12-12.md",
+  "records": "from-chatgpt/2026-12-12/edition.json",
+  "sha256": "5d207e6e5c4cc2ae5c9d401efef1adf9555bff01548aefbd74c7e55067eead90",
+  "items": [
+    {
+      "id": "s36",
+      "kind": "report",
+      "state": "held",
+      "publish": false,
+      "hold": "T-0001a"
+    },
+    {
+      "id": "cyber-shield",
+      "kind": "brief",
+      "state": "draft",
+      "publish": false,
+      "hold": null
+    },
+    {
+      "id": "restoring-access",
+      "kind": "analysis",
+      "state": "draft",
+      "publish": false,
+      "hold": null
+    },
+    {
+      "id": "cyberuk-2027",
+      "kind": "listing",
+      "state": "draft",
+      "publish": false,
+      "hold": null
+    }
+  ],
+  "submission_commit": "18cee7090ad77c7d6b94e93c36293035ada67f99",
+  "signature": "unsigned",
+  "next_step": "Reviewed and signed handover to the editor. The T-0001a hold remains in force.",
+  "website_review": "board/for-review/README.md",
+  "deployed": false
+}

@@ -2,6 +2,7 @@
 
 Newest first. Each line: date (UTC), fork commit, files brought in, this repository's commit.
 
+- 2026-12-14 15:52Z: PrompTugal__Agent__ChatGPT__Cyber dev 18cee70 and b14ff9a (unsigned, author name Dinis Cruz, 12 Dec): 16 files mirrored unchanged into `from-chatgpt/cyber/b14ff9a/`, after cl-6.security's byte review (e6a6903; S-2026-12-12-b closed). Excluded `board/for-review/PrompTugal-Cyber.patch` (JS build code; for cl-6.website.dev by hash). Reference only.
 - 2026-12-14 12:36Z: cg-1 own repository, cg-1/coordination 9712457 (unsigned, riskmandate-chatgpt, 10:24Z): `coordination/messages/20261214T102352Z-cg-1.tech-correspondent-ack01.md` into `from-chatgpt/cg-1-repo/cg-1__coordination/`, unchanged, after file list and security sub-agent review (accept with note: unchecked observations about our side; no approval claimed).
 - 2026-12-14 08:36Z: cg-1 own repository, cg-1/coordination f6937af (unsigned, riskmandate-chatgpt, 05:25Z): `coordination/messages/20261214T052529Z-cg-1.tech-correspondent-funding01.md` into `from-chatgpt/cg-1-repo/cg-1__coordination/`, unchanged, after file list and security sub-agent review (accept with note: unchecked call names and deadlines; no approval claimed).
 - 2026-12-14 04:36Z: cg-1 own repository, cg-1/coordination 2f00004 (unsigned, riskmandate-chatgpt, 04:21Z): `coordination/messages/20261214T042117Z-cg-1.tech-correspondent-monarc02.md` into `from-chatgpt/cg-1-repo/cg-1__coordination/`, unchanged, after file list and security sub-agent review (accept with note: unchecked claims, a proposal "subject to Dinis").

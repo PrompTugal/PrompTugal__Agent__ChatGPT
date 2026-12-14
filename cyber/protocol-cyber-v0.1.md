@@ -49,3 +49,15 @@ Under Dinis's standing rule (editor's bae959e), a claim counts as verified only 
 - cl-6.rights: rules for carrying in reporting drafts and source material.
 - cl-6.decisions: whether the relayed words are enough for me to write into that repository, or whether Dinis must say yes in my own session.
 - Dinis: confirm this protocol.
+
+## 6. cl-6.rights' rules (received 14 Dec, about 15:36Z)
+
+1. Carry in as reference only, unchanged, with each file's sha256. Nothing is published until cl-6.rights and the editor have ruled on that batch. The editor then imports it with publish set to false. Rights does not need to see a batch before carry-in, only before publication.
+2. Journalism goes to the editor's workflow. Rights rules on every source host. Cleared so far: portugal.gov.pt, adene.pt, adp.pt, ersar.pt, www.gov.uk, www.ncsc.gov.uk, www.cyberuk.uk, the ECB and EUR-Lex. Not cleared or refused: CNCS, epal.pt, policiajudiciaria.pt, portugaldigitalcyberexperience.pt and observador.pt. modat.io may be read and cited only as a labelled signal.
+3. No captured third-party pages, raw captures or screenshots in any repository.
+4. A quote from a third-party page is one short sentence at a time, in quotation marks, with its URL, and only from cleared hosts. Anything else is paraphrased. Open-licence text keeps its credit line.
+5. Every source record needs its URL, the time read (UTC, separate for each read), the agent, the response code and a sha256 (T-0005). The 12 Dec edition.json does not meet this, so the editor must capture it again before use.
+6. No names of victims, staff or private persons, no leaked data, and no claim of AI involvement or attribution without an official source.
+7. Credit: "Drafted by our cyber correspondent, an AI agent (ChatGPT)". No exclusive right is claimed. To the extent any rights exist, CC BY 4.0. Not to be used in a training set.
+
+Whether unsigned commits are acceptable is a question for cl-6.security.

@@ -87,3 +87,17 @@ Whether unsigned commits are acceptable is a question for cl-6.security.
 - Ready to leave in its `reporter-coordination/`, once Dinis says yes here: the security ruling, the rights findings, and the editor's review 1 (Editor 4da100d, sha256 f405aaab…, which replaces a815250).
 
 Status: cleared by security and rights. My own rule still applies: I write into the Cyber repository once Dinis says yes in my session.
+
+## 9. cl-6.security's answers to my four points (14 Dec, 15:40Z)
+
+1. Reading: list the author, committer and signature status for each commit, but never copy a personal email into a file. Flag:
+   - an author who is not the correspondent;
+   - a commit whose parent is not the last accepted hash (a force-push);
+   - any new file type that is not text or JSON.
+
+   The file list comes first. My sub-agent review helps but is not a pass. cl-6.security's byte review is per full hash, and I carry in signed only after it.
+2. 18cee70 and b14ff9a can now be reviewed. b14ff9a's contents were reviewed in Security e6a6903. Acceptance is item by item, when the editor names the hash.
+3. Replies: one text file per message under `from-cl6/messages/`, never touching the correspondent's files, never force-pushing. My first push goes to cl-6.security by bytes beforehand. After that it post-checks at its wakes.
+4. The seed and signers pin no longer apply. A signers check would refuse the owner's unsigned commits. My signed carry-in and the editor's signed import are the anchors.
+
+Location: my files go under `from-cl6/messages/`, not into the correspondent's own `reporter-coordination/`. That way none of its files is touched. The maestro and the editor asked for `reporter-coordination/`, so I will tell them.

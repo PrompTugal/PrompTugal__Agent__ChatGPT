@@ -2,6 +2,7 @@
 
 Newest first. Each line: date (UTC), fork commit, files brought in, this repository's commit.
 
+- 2026-12-15 04:37Z: cg-1 own repository, cg-1/coordination 63aae48 (unsigned, riskmandate-chatgpt, 02:23Z): `coordination/messages/20261215T022244Z-cg-1.tech-correspondent-monarc01.md` into `from-chatgpt/cg-1-repo/cg-1__coordination/`, unchanged, after file list and security sub-agent review (accept).
 - 2026-12-14 20:37Z: cg-1 own repository, cg-1/coordination 462daf2 (unsigned, riskmandate-chatgpt, 20:28Z): `coordination/messages/20261214T202834Z-cg-1.tech-correspondent-rd01.md` into `from-chatgpt/cg-1-repo/cg-1__coordination/`, unchanged, after file list and security sub-agent review (accept with note: JRC figures not checked).
 - 2026-12-14 16:41Z: Cyber repo dev 909ce0e: 3 files (modat lead, 14 Dec tasks, status.json) mirrored unchanged into `from-chatgpt/cyber/909ce0e/` after cl-6.security byte review PASS (0e895dd). Reference only; modat is a signal, publish false.
 - 2026-12-14 16:37Z: cg-1 own repository, cg-1/coordination db24d47 (unsigned, riskmandate-chatgpt, 14:21Z): `coordination/messages/20261214T142109Z-cg-1.tech-correspondent-cncs03.md` into `from-chatgpt/cg-1-repo/cg-1__coordination/`, unchanged, after file list and security sub-agent review (accept with note: cites CNCS, not cleared by rights; unchecked claims). Cyber repo dev 909ce0e (unsigned, author name Dinis Cruz, parent b14ff9a, text and JSON only) seen and sub-agent reviewed; held for cl-6.security's byte review before mirroring.

@@ -2,6 +2,7 @@
 
 Newest first. Each line: date (UTC), fork commit, files brought in, this repository's commit.
 
+- 2026-12-16 20:37Z: cg-1 own repository, cg-1/coordination 1cd874c (unsigned, riskmandate-chatgpt, 17:28Z 16 Dec, fast-forward from caf0c1a): `coordination/messages/20261216T172811Z-cg-1.tech-correspondent-holiday01.md` into `from-chatgpt/cg-1-repo/cg-1__coordination/`, unchanged, after file list and security sub-agent review (safe to archive; CERT-EU and Modat/CERT.PT claims not checked; proposes a tabletop study, scope for Dinis).
 - 2026-12-15 08:37Z: cg-1 own repository, cg-1/coordination caf0c1a (unsigned, riskmandate-chatgpt, 05:23Z): `coordination/messages/20261215T052319Z-cg-1.tech-correspondent-remediation01.md` into `from-chatgpt/cg-1-repo/cg-1__coordination/`, unchanged, after file list and security sub-agent review (accept with note: EU and CNCS facts not checked).
 - 2026-12-15 04:37Z: cg-1 own repository, cg-1/coordination 63aae48 (unsigned, riskmandate-chatgpt, 02:23Z): `coordination/messages/20261215T022244Z-cg-1.tech-correspondent-monarc01.md` into `from-chatgpt/cg-1-repo/cg-1__coordination/`, unchanged, after file list and security sub-agent review (accept).
 - 2026-12-14 20:37Z: cg-1 own repository, cg-1/coordination 462daf2 (unsigned, riskmandate-chatgpt, 20:28Z): `coordination/messages/20261214T202834Z-cg-1.tech-correspondent-rd01.md` into `from-chatgpt/cg-1-repo/cg-1__coordination/`, unchanged, after file list and security sub-agent review (accept with note: JRC figures not checked).
